@@ -1,7 +1,7 @@
 {{ if gt (len .TableOfContents) 32 }}
   <div class="in-page-navigation-header">
     <p class="quick-caption">이 페이지의 구성</p>
-    {{ $title := .Params.title | default .Params.name }}
+    {{ $title := .Title | default .Params.name }}
     <p class="quick-title">{{ $title }}</p>
   </div>
   <!-- TableOfContents가 정상적으로 생성된 경우 -->

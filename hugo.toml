@@ -1,8 +1,14 @@
 baseURL = "https://eGovFramework.github.io/egovframe-docs/"
-languageCode = 'kr'
+locale = 'ko-KR'
 title = '표준프레임워크 개발가이드'
 theme = 'krds-theme'
 port = 8888
+
+# GitHub용 목차 대신 intro/_index.md가 실행환경 소개 페이지와 인쇄본을 생성합니다.
+[[module.mounts]]
+  source = 'content'
+  target = 'content'
+  files = ['! egovframe-runtime/intro.md', '**']
 
 [markup.tableOfContents]
 startLevel = 2  # h2부터 시작
